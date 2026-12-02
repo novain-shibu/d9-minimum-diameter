@@ -1,0 +1,12 @@
+python 3.12.10 numpy 2.5.3 AMD64
+interface check: all 20 centres have 11 unit + 5 diameter distances, sorted x, in the lens
+verify_d9: Dt = np.float64(2.5692369799514063)  images = 20  radii in [0.0030205312, 0.0039932433]  workers=6 split=8
+  32/256 done, 16,622 boxes, 2 s
+  64/256 done, 38,066 boxes, 3 s
+  96/256 done, 40,050 boxes, 3 s
+  128/256 done, 42,468 boxes, 4 s
+  160/256 done, 14,188,294 boxes, 236 s
+  192/256 done, 33,087,596 boxes, 377 s
+  224/256 done, 41,308,900 boxes, 422 s
+  256/256 done, 52,504,440 boxes, 496 s
+{'result': 'ALL CLOSED (rigorous rounding)', 'sub_boxes': 256, 'boxes': 52504440, 'ball_skips': 6634, 'seconds': 495.6}

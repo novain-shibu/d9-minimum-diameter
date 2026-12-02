@@ -1,0 +1,17 @@
+T1 trace test (240 perturbed shapes + 20 optimum copies, 6 cores)
+  24/240 shapes traced, 22 s, {'tiny box reached (ok)': 24}
+  48/240 shapes traced, 40 s, {'tiny box reached (ok)': 48}
+  72/240 shapes traced, 58 s, {'tiny box reached (ok)': 72}
+  96/240 shapes traced, 76 s, {'tiny box reached (ok)': 96}
+  120/240 shapes traced, 94 s, {'tiny box reached (ok)': 120}
+  144/240 shapes traced, 112 s, {'tiny box reached (ok)': 144}
+  168/240 shapes traced, 130 s, {'tiny box reached (ok)': 168}
+  192/240 shapes traced, 149 s, {'tiny box reached (ok)': 192}
+  216/240 shapes traced, 167 s, {'tiny box reached (ok)': 216}
+  240/240 shapes traced, 186 s, {'tiny box reached (ok)': 240}
+  results: {'tiny box reached (ok)': 240, 'outside-cuts copy -> dropped': 12, 'in-cuts copy -> ball': 8}
+T2 coordinate conventions
+  20 centres checked
+T3 rounding brackets (exact fractions)
+  bracket failures: 0
+SELF-REVIEW: NO BUGS FOUND

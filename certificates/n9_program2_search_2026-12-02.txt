@@ -1,0 +1,11 @@
+verify2_d9 | python 3.12.10 numpy 2.5.3 | Dt = np.float64(2.569236979951408) | balls 20 r in [0.0030205312, 0.0039932433]
+interface check: all 20 centres: 11 unit + 5 diameter distances, sorted x, x >= 0
+  16/128 pieces, 2,474,546 boxes, 17 s
+  32/128 pieces, 6,951,872 boxes, 42 s
+  48/128 pieces, 12,575,746 boxes, 74 s
+  64/128 pieces, 19,807,090 boxes, 108 s
+  80/128 pieces, 26,739,746 boxes, 143 s
+  96/128 pieces, 34,308,396 boxes, 184 s
+  112/128 pieces, 41,818,892 boxes, 231 s
+  128/128 pieces, 53,392,184 boxes, 31139 s
+{'result': 'ALL CLOSED (program 2, independent rounding)', 'pieces': 128, 'boxes': 53392184, 'ball_skips': 6800, 'seconds': 31138.9}
