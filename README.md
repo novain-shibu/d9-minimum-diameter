@@ -1,6 +1,10 @@
 # D(9): the minimum ratio of largest to smallest distance among 9 points in the plane
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24749327.svg)](https://doi.org/10.5281/zenodo.24749327)
+
 Author: Novain Shibu (ORCID 0009-0001-5143-6088)
+Cite: Novain Shibu, *D(9): a computer-assisted proof of the minimum max-to-min distance ratio for 9 points in the
+plane*, Zenodo, 2026. https://doi.org/10.5281/zenodo.24749328 (v1.0.0)
 
 Claim (computer-assisted): D(9) = 2.569236979951405834635090054637118325395313203171594484454041303717...
 attained by the 9-point configuration first found by Cantrell (2009); D(9)^2 = 6.6009786591498205...
