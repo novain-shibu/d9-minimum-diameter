@@ -7,9 +7,15 @@ Cite: Novain Shibu, *D(9): a computer-assisted proof of the minimum max-to-min d
 plane*, Zenodo, 2026. https://doi.org/10.5281/zenodo.24749328 (v1.0.0)
 
 Claim (computer-assisted): D(9) = 2.569236979951405834635090054637118325395313203171594484454041303717...
-attained by the 9-point configuration first found by Cantrell (2009); D(9)^2 = 6.6009786591498205...
+attained by the 9-point configuration found by E. Daroczy-Kiss (2005, D(9) < 2.5693) and listed on Erich Friedman's page
+as found by David Cantrell (2009); D(9)^2 = 6.6009786591498205...
 The optimal configuration is unique up to similarity. Known before: n <= 7 (Bateman-Erdos 1951),
-n = 8 (Bezdek-Fodor 1999).
+n = 8 (Bezdek-Fodor 1999). For n = 9, Audet, Fournier, Hansen and Messine (2010) conjectured that this configuration is
+optimal. Hanchu Huang published an independent computer-assisted proof in December 2026
+(https://hexagonmath.org/2612.00404v1).
+
+History reference: E. Daroczy-Kiss, *A new bound for the minimal diameter of nine coplanar congruent disks*, Annales Univ.
+Sci. Budapest., Sect. Comp. 25 (2005), 25-35.
 
 Read PROOF.md first. Every step is either proved on paper there or checked by a program with rigorous arithmetic.
 

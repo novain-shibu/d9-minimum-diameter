@@ -15,4 +15,4 @@ keywords:
   - computer-assisted proof
   - interval arithmetic
   - branch and bound
-abstract: "Computer-assisted proof that the smallest possible ratio of largest to smallest distance among 9 points in the plane is 2.5692369799514058..., attained uniquely (up to similarity) by Cantrell's 2009 configuration. Interval Krawczyk certificate, local uniqueness certificates, and two independent outward-rounded branch-and-bound searches. Not yet peer reviewed."
+abstract: "Computer-assisted proof that the smallest possible ratio of largest to smallest distance among 9 points in the plane is 2.5692369799514058..., attained uniquely (up to similarity) by the configuration of Daroczy-Kiss (2005) and Cantrell (2009). Interval Krawczyk certificate, local uniqueness certificates, and two independent outward-rounded branch-and-bound searches. Not yet peer reviewed."
